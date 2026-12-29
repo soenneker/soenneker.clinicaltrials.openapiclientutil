@@ -47,7 +47,7 @@
     <ItemGroup>
         <PackageReference Include="Soenneker.ClinicalTrials.HttpClients" Version="11.0.3" />
         <PackageReference Include="Soenneker.ClinicalTrials.OpenApiClient" Version="11.0.2" />
-        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.933" />
+        <PackageReference Include="Soenneker.Utils.AsyncSingleton" Version="11.0.934" />
     </ItemGroup>
     <ItemGroup><InternalsVisibleTo Include="Soenneker.ClinicalTrials.OpenApiClientUtil.Tests" /></ItemGroup>
 </Project>
